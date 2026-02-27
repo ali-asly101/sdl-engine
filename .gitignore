@@ -1,0 +1,16 @@
+# Ignore Visual Studio files
+.vs/
+
+# Ignore build output
+x64/
+*.exe
+*.obj
+*.pdb
+*.dll
+
+# Ignore SDL DLLs if needed
+SDL3.dll
+SDL3_image.dll
+
+Project2/assets/*
+!Project2/assets/.gitkeep
